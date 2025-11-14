@@ -8,6 +8,7 @@ int Tabuleiro[10][10]; // definindo a matriz
         for (int j = 0; j < 10; j++) {
             Tabuleiro[i][j] = 0;
         }
+        
     }
 
     //colocando o  navio vertical (tamanho 3)

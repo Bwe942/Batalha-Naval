@@ -20,6 +20,16 @@ int Tabuleiro[10][10]; // definindo a matriz
     for (int j = 1; j < 5; j++) { // começa na coluna B indice 1
         Tabuleiro[7][j] = 3;          // linha 8 indice 7
     }
+    // navios diagonal tamanho 3 
+    for (int k = 3, l = 3; k > 0 && l > 0; k--,l--) // começa linha 4 indice 3 e sobe ate linha 2  indice 1
+    {
+       Tabuleiro[l][k] = 3;
+    }
+    // navios diagonal tamanho 3 
+    for (int m = 9, n = 9; m > 6 && n > 6; m--,n--) // começa na linha 10 indice 9 e sobe ate linha 8 indice 7 
+    {
+       Tabuleiro[m][n] = 3;
+    }
 
     //imprimir tabuleiro
     printf("  ");
